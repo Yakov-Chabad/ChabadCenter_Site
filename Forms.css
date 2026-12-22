@@ -31,83 +31,199 @@
    tan shading. Form tones: deep red #a31616, tan #e8d5b5,
    warm brown #4a2c1a. Colors only, no layout changes,
    except trimming excess space above the flyer graphic.
+
+   Specificity note (Dec 22 fix): the site header's form-redesign
+   CSS styles this form with ID-level selectors and !important
+   (form id = AID, total is #total_amount, payment markup is
+   .credit_card / .billing_address / .form-address-table, as in
+   the site's other form CSS). Plain class selectors lost to it,
+   so every rule below is scoped by scope-aid AND form[id=AID]
+   with repeated class/attribute selectors to outrank it.
    ============================================================ */
 
-/* Section headings (RESERVATION QUANTITY, Payment, Billing Address) */
-html:has(meta[name="scope-aid"][content="7769821"]) .form-header-group .form-header,
-html:has(meta[name="scope-aid"][content="7769821"]) .form-header,
-html:has(meta[name="scope-aid"][content="7769821"]) form h2,
-html:has(meta[name="scope-aid"][content="7769821"]) form h3,
-html:has(meta[name="scope-aid"][content="7769821"]) .form-section-heading,
-html:has(meta[name="scope-aid"][content="7769821"]) td.form-section-heading {
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-header.form-header.form-header,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-header-group .form-header.form-header,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_head"] .form-header.form-header,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_head"] h2,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_head"] h3,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] h2.form-header,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] h3.form-header,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_payform"] > .form-label.form-label,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_payform"] > label.form-label,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-payment-methods.form-payment-methods > .form-label,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"] .form-header.form-header {
   color: #a31616 !important;
   border-color: #e8d5b5 !important;
 }
 
-/* Field labels in warm brown */
-html:has(meta[name="scope-aid"][content="7769821"]) .form-label,
-html:has(meta[name="scope-aid"][content="7769821"]) .form-label-left,
-html:has(meta[name="scope-aid"][content="7769821"]) .form-label-right {
-  color: #4a2c1a !important;
-}
-
-/* Total amount */
-html:has(meta[name="scope-aid"][content="7769821"]) .form-total,
-html:has(meta[name="scope-aid"][content="7769821"]) [class*="total-amount"],
-html:has(meta[name="scope-aid"][content="7769821"]) [id*="total"] {
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .credit_card.credit_card th,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .credit_card.credit_card strong,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .credit_card.credit_card b,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .credit_card.credit_card h2,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .credit_card.credit_card h3,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .credit_card.credit_card h4,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .billing_address.billing_address th,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .billing_address.billing_address strong,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .billing_address.billing_address b,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .billing_address.billing_address h2,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .billing_address.billing_address h3,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .billing_address.billing_address h4,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-address-table.form-address-table th,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-address-table.form-address-table td[colspan] strong,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-address-table.form-address-table td[colspan] b,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-sub-header.form-sub-header,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-payment-methods .form-radio-item label {
   color: #a31616 !important;
 }
 
-/* Submit button */
-html:has(meta[name="scope-aid"][content="7769821"]) .form-submit-button,
-html:has(meta[name="scope-aid"][content="7769821"]) input[type="submit"],
-html:has(meta[name="scope-aid"][content="7769821"]) button[type="submit"] {
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-label.form-label,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-label-left.form-label-left,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-label-right.form-label-right,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-label-top.form-label-top,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [id^="label_"] > label,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-address-table label,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .credit_card label.form-sub-label,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .billing_address label {
+  color: #4a2c1a !important;
+}
+
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_payform"] > .form-label.form-label.form-label,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-payment-methods.form-payment-methods .form-radio-item.form-radio-item label {
+  color: #a31616 !important;
+}
+
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] #total_amount#total_amount#total_amount,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] #total_amount#total_amount span,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_totalamount"] #total_amount#total_amount,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_totalamount"] .form-input.form-input,
+html:has(meta[name="scope-aid"][content="7769821"]) body #total_amount#total_amount {
+  color: #a31616 !important;
+}
+
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-submit-button.form-submit-button.form-submit-button,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] button.form-submit-button.form-submit-button,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] input.form-submit-button.form-submit-button,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-buttons-wrapper.form-buttons-wrapper button,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-buttons-wrapper.form-buttons-wrapper input[type="submit"],
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] input[type="submit"][type="submit"],
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] button[type="submit"][type="submit"] {
   background-color: #a31616 !important;
   background-image: none !important;
   border-color: #a31616 !important;
   color: #ffffff !important;
-}
-html:has(meta[name="scope-aid"][content="7769821"]) .form-submit-button:hover,
-html:has(meta[name="scope-aid"][content="7769821"]) input[type="submit"]:hover,
-html:has(meta[name="scope-aid"][content="7769821"]) button[type="submit"]:hover {
-  background-color: #8c1212 !important;
-  border-color: #8c1212 !important;
+  box-shadow: 0 4px 12px rgba(163, 22, 22, 0.25) !important;
 }
 
-/* Input focus: tan/deep red instead of blue */
-html:has(meta[name="scope-aid"][content="7769821"]) .form-textbox:focus,
-html:has(meta[name="scope-aid"][content="7769821"]) .form-dropdown:focus,
-html:has(meta[name="scope-aid"][content="7769821"]) .form-textarea:focus,
-html:has(meta[name="scope-aid"][content="7769821"]) input:focus,
-html:has(meta[name="scope-aid"][content="7769821"]) select:focus,
-html:has(meta[name="scope-aid"][content="7769821"]) textarea:focus {
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-submit-button.form-submit-button:hover,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-buttons-wrapper button:hover,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] input[type="submit"]:hover {
+  background-color: #8c1212 !important;
+  border-color: #8c1212 !important;
+  color: #ffffff !important;
+}
+
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] input:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] select:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] textarea:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] input:focus-visible,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] select:focus-visible,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] textarea:focus-visible,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-textbox.form-textbox:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-dropdown.form-dropdown:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-textarea.form-textarea:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-spinner-input.form-spinner-input:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .js-cc-number.js-cc-number:focus {
   border-color: #a31616 !important;
-  box-shadow: 0 0 0 1px #e8d5b5 !important;
+  box-shadow: 0 0 0 3px rgba(232, 213, 181, 0.9) !important;
   outline-color: #a31616 !important;
 }
 
-/* Quantity steppers: tan accents */
-html:has(meta[name="scope-aid"][content="7769821"]) .form-spinner-up,
-html:has(meta[name="scope-aid"][content="7769821"]) .form-spinner-down,
-html:has(meta[name="scope-aid"][content="7769821"]) .ch-step-btn {
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-spinner-up.form-spinner-up,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-spinner-down.form-spinner-down,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] td.form-spinner-up,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] td.form-spinner-down,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] table.form-spinner td.form-spinner-up,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] table.form-spinner td.form-spinner-down,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .ch-stepper button,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [class*="stepper"] button,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] button[class*="step"],
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .ch-step-btn.ch-step-btn {
   background-color: #e8d5b5 !important;
+  background-image: none !important;
   color: #4a2c1a !important;
   border-color: #e8d5b5 !important;
 }
 
-/* Checked radios/checkboxes (sponsorship amounts) */
-html:has(meta[name="scope-aid"][content="7769821"]) input[type="radio"],
-html:has(meta[name="scope-aid"][content="7769821"]) input[type="checkbox"] {
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-spinner-up:hover,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-spinner-down:hover,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [class*="stepper"] button:hover {
+  background-color: #dcc49c !important;
+  color: #4a2c1a !important;
+}
+
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_optin"][data-type="control_optin"],
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_optin"] .form-input.form-input,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_optin"] .form-checkbox-item.form-checkbox-item,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [class*="optin"][class*="optin"],
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [class*="opt-in"][class*="opt-in"] {
+  background-color: #fdf7e7 !important;
+  border-color: #e8d5b5 !important;
+  color: #4a2c1a !important;
+}
+
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_optin"] label,
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_optin"] .form-label {
+  color: #4a2c1a !important;
+}
+
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] input[type="radio"],
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] input[type="checkbox"] {
   accent-color: #a31616 !important;
 }
 
-/* Trim excess space above the flyer graphic:
-   page title block bottom spacing + first image paragraph top margin */
-html:has(meta[name="scope-aid"][content="7769821"]) .article-header {
+html:has(meta[name="scope-aid"][content="7769821"]) body .article-header.article-header,
+html:has(meta[name="scope-aid"][content="7769821"]) body header.article-header {
+  margin-top: 0 !important;
   margin-bottom: 0 !important;
-  padding-bottom: 0 !important;
+  padding-top: 10px !important;
+  padding-bottom: 6px !important;
 }
-html:has(meta[name="scope-aid"][content="7769821"]) p:has(> img) {
+
+html:has(meta[name="scope-aid"][content="7769821"]) body .article-header__title.article-header__title,
+html:has(meta[name="scope-aid"][content="7769821"]) body .article-header h1 {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+html:has(meta[name="scope-aid"][content="7769821"]) body #ContentBody#ContentBody,
+html:has(meta[name="scope-aid"][content="7769821"]) body #formContainer#formContainer,
+html:has(meta[name="scope-aid"][content="7769821"]) body #co_content_container,
+html:has(meta[name="scope-aid"][content="7769821"]) body #co_body_container,
+html:has(meta[name="scope-aid"][content="7769821"]) body .master-content-wrapper,
+html:has(meta[name="scope-aid"][content="7769821"]) body .content-area-parent,
+html:has(meta[name="scope-aid"][content="7769821"]) body article.content,
+html:has(meta[name="scope-aid"][content="7769821"]) body .js-content {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-all.form-all {
+  padding-top: 10px !important;
+  margin-top: 0 !important;
+}
+
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-line[data-type="control_image"],
+html:has(meta[name="scope-aid"][content="7769821"]) body form[id="7769821"][id="7769821"] .form-line[data-type="control_text"]:has(img),
+html:has(meta[name="scope-aid"][content="7769821"]) body p:has(> img[src*="RMcf14042533"]),
+html:has(meta[name="scope-aid"][content="7769821"]) body div:has(> img[src*="RMcf14042533"]),
+html:has(meta[name="scope-aid"][content="7769821"]) body li:has(> img[src*="RMcf14042533"]),
+html:has(meta[name="scope-aid"][content="7769821"]) body .form-line:has(img[src*="RMcf14042533"]) {
   margin-top: 0 !important;
   padding-top: 0 !important;
 }
+
+html:has(meta[name="scope-aid"][content="7769821"]) body img[src*="RMcf14042533"] {
+  margin-top: 0 !important;
+  display: block !important;
+}
+
