@@ -164,11 +164,7 @@ html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] [class*="step
   color: #4a2c1a !important;
 }
 
-html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_optin"][data-type="control_optin"],
-html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_optin"] .form-input.form-input,
-html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_optin"] .form-checkbox-item.form-checkbox-item,
-html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] [class*="optin"][class*="optin"],
-html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] [class*="opt-in"][class*="opt-in"] {
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] [data-type="control_optin"] .form-checkbox-item.form-checkbox-item {
   background-color: #fdf7e7 !important;
   border-color: #e8d5b5 !important;
   color: #4a2c1a !important;
@@ -235,10 +231,7 @@ html:has(form[id="7769821"]) body img[src*="RMcf14042533"] {
    quantity steppers stayed pale blue in incognito screenshot.
    Opt-in is a checkbox form-line, not control_optin; steppers
    are table.form-spinner cells. Target those exact structures. */
-html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-checkbox-item.form-checkbox-item.form-checkbox-item,
-html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-line[data-type="control_checkbox"] .form-input,
-html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-line:has(.form-checkbox-item) .form-input,
-html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] li.form-line:has(input.form-checkbox) {
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-checkbox-item.form-checkbox-item.form-checkbox-item {
   background-color: #fdf7e7 !important;
   background-image: none !important;
   border-color: #e8d5b5 !important;
@@ -285,10 +278,11 @@ html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-i
 html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-item:has(input:checked) label,
 html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-item:active label,
 html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-item:focus-within label {
-  background-color: #a31616 !important;
+  background-color: transparent !important;
   background-image: none !important;
-  border-color: #a31616 !important;
-  color: #ffffff !important;
+  border-color: transparent !important;
+  color: #a31616 !important;
+  font-weight: 600 !important;
 }
 html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-other-input:focus,
 html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-checkbox-other-input:focus,
@@ -368,4 +362,53 @@ html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all inpu
 }
 html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all input[type="radio"]:checked::after {
   background-color: #a31616 !important;
+}
+
+/* Chinese Dinner follow-up 4 (Dec 22): highlight overflow fix.
+   Tan bg was on wider containers (.form-line/.form-input) than
+   the rounded item, spilling past its corners. Bg now only on
+   the item itself, radius = redesign --form-field-radius (8px),
+   containers transparent. Donation selected softened: cream
+   item, deep red border, red/brown text, no solid red block. */
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-line:has(.form-checkbox-item),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-line:has(.form-radio-item),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-line .form-input:has(.form-checkbox-item),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-line .form-input:has(.form-radio-item),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all [data-type="control_optin"],
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all [class*="optin"],
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all [class*="opt-in"] {
+  background-color: transparent !important;
+  background-image: none !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item {
+  border-radius: calc(var(--form-field-radius, 8px) * var(--form-scale, 1)) !important;
+  overflow: hidden !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item.active-option,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item.active,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item:has(input:checked),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item.active-option,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item.active,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item:has(input:checked) {
+  background-color: #fdf7e7 !important;
+  background-image: none !important;
+  border: 1px solid #a31616 !important;
+  border-radius: calc(var(--form-field-radius, 8px) * var(--form-scale, 1)) !important;
+  box-shadow: none !important;
+  color: #4a2c1a !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item.active-option label,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item.active label,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item:has(input:checked) label,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item.active-option label,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item:has(input:checked) label {
+  background-color: transparent !important;
+  background-image: none !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  color: #a31616 !important;
+  font-weight: 600 !important;
 }
