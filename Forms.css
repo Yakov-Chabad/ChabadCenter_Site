@@ -299,3 +299,73 @@ html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] input[type="c
   outline-color: #a31616 !important;
   accent-color: #a31616 !important;
 }
+
+/* Chinese Dinner follow-up 3 (Dec 22): exact form-redesign
+   selectors from w2.Chabad.org form-style.css / form-script.js.
+   Redesign is variable-driven: default-theme sets
+   --contrast-form-color:#4c56b7 (indigo headings/submit),
+   --accent-form-color:#317cb8 (blue total/focus/checked),
+   --accent-form-light:#eaf2f8, --accent-form-medium:#d6e5f1
+   (stepper bg). Override variables + exact selectors. */
+html:has(form[id="7769821"]),
+html:has(form[id="7769821"]) body form[id="7769821"] {
+  --primary-form-color: #a31616 !important;
+  --contrast-form-color: #a31616 !important;
+  --accent-form-color: #a31616 !important;
+  --accent-form-light: #fdf7e7 !important;
+  --accent-form-medium: #e8d5b5 !important;
+  --text-form-dark: #4a2c1a !important;
+  --border-form-color: #dcc49c !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-header,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all tr.credit_card th,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all tr.billing_address th {
+  color: #a31616 !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all #total_amount {
+  color: #a31616 !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-submit-button {
+  background-color: #a31616 !important;
+  color: #ffffff !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-textbox:focus,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-textarea:focus,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-dropdown:focus,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .stripe-elements-mountpoint:focus-within {
+  border-color: #a31616 !important;
+  outline-color: #a31616 !important;
+  box-shadow: 0 0 0 3px rgba(232, 213, 181, 0.9) !important;
+}
+/* JS-injected steppers: .custom-number-wrapper > button.qty-btn.minus/.plus */
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .custom-number-wrapper .qty-btn {
+  background: #e8d5b5 !important;
+  background-color: #e8d5b5 !important;
+  color: #4a2c1a !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .custom-number-wrapper .qty-btn:focus-visible {
+  outline: 2px solid #a31616 !important;
+}
+/* Opt-in + sponsorship selected: script toggles .active-option/.active */
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item.active-option,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item.active-option,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item.active,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item.active {
+  background-color: #fdf7e7 !important;
+  border-color: #a31616 !important;
+  color: #4a2c1a !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item:hover,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item:hover {
+  border-color: #a31616 !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all input[type="checkbox"]:checked {
+  background-color: #a31616 !important;
+  border-color: #a31616 !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all input[type="radio"]:checked {
+  border-color: #a31616 !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all input[type="radio"]:checked::after {
+  background-color: #a31616 !important;
+}
