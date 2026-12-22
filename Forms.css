@@ -266,3 +266,36 @@ html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-spinner
   color: #a31616 !important;
   background-color: transparent !important;
 }
+
+/* Chinese Dinner follow-up 2 (Dec 22): sponsorship/donation
+   amount options turned blue when clicked/selected. Cover
+   checked, active, focus and focus-within states. */
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-item.form-radio-item:has(input:checked),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-item.form-radio-item:active,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-item.form-radio-item:focus-within,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-checkbox-item.form-checkbox-item:has(input:checked),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-checkbox-item.form-checkbox-item:focus-within {
+  background-color: #fdf7e7 !important;
+  background-image: none !important;
+  border-color: #a31616 !important;
+  box-shadow: 0 0 0 3px rgba(232, 213, 181, 0.9) !important;
+  color: #4a2c1a !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-item input:checked + label,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-item:has(input:checked) label,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-item:active label,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-item:focus-within label {
+  background-color: #a31616 !important;
+  background-image: none !important;
+  border-color: #a31616 !important;
+  color: #ffffff !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-radio-other-input:focus,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-checkbox-other-input:focus,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] input[type="radio"]:focus-visible,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] input[type="checkbox"]:focus-visible {
+  border-color: #a31616 !important;
+  box-shadow: 0 0 0 3px rgba(232, 213, 181, 0.9) !important;
+  outline-color: #a31616 !important;
+  accent-color: #a31616 !important;
+}
