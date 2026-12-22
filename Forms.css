@@ -432,3 +432,44 @@ html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .for
   background-image: none !important;
   box-shadow: none !important;
 }
+
+/* Chinese Dinner follow-up 5 (Dec 22): Other amount typed text
+   was blackish, not matching other amounts. Match amount text:
+   brown normal, deep red semibold when selected/active/focus.
+   Covers .form-radio-other-input, .form-checkbox-other-input,
+   #input_partial, input inside radio/checkbox item label. */
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-other-input.form-radio-other-input,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-other-input.form-checkbox-other-input,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all #input_partial#input_partial,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item label input[type="text"],
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item label input[type="number"],
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item label input[type="text"],
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item label input[type="number"] {
+  color: #4a2c1a !important;
+  -webkit-text-fill-color: #4a2c1a !important;
+  caret-color: #a31616 !important;
+  font: inherit !important;
+  font-weight: inherit !important;
+  background-color: transparent !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item.active-option .form-radio-other-input,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item.active .form-radio-other-input,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item:has(input:checked) .form-radio-other-input,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item.active-option .form-checkbox-other-input,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item:has(input:checked) .form-checkbox-other-input,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-other-input:focus,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-other-input:focus,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all #input_partial:focus,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item:focus-within label input[type="text"],
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item:focus-within label input[type="number"] {
+  color: #a31616 !important;
+  -webkit-text-fill-color: #a31616 !important;
+  font-weight: 600 !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-other-input::placeholder,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-other-input::placeholder,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all #input_partial::placeholder {
+  color: #8a6d5a !important;
+  -webkit-text-fill-color: #8a6d5a !important;
+  opacity: 1 !important;
+}
