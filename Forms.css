@@ -1,0 +1,28 @@
+/*
+  Forms.css — site-wide per-form customization for thechabadcenter.org (ChabadOne)
+
+  How it works:
+  - This file is linked once from ChabadOne Settings > General Settings >
+    Custom Header Code. After that, ChabadOne settings are never touched again.
+  - Each form gets its own section below, scoped to that one form by its
+    Article/Document ID (AID), so styling one form never affects any other.
+  - To style a new form: add a section like the example, with the form's AID
+    and colors matched to its flyer, commit, and push. GitHub Pages serves
+    the update within a few minutes and the form picks it up automatically.
+  - This file only changes appearance (colors, headings, buttons).
+    Forms themselves are still created in ChabadOne as usual.
+
+  Example section (commented out — copy, uncomment, fill in the AID and colors):
+
+  html:has(meta[name="scope-aid"][content="<AID>"]) h1,
+  html:has(meta[name="scope-aid"][content="<AID>"]) h2 {
+    color: #123456 !important;
+  }
+  html:has(meta[name="scope-aid"][content="<AID>"]) input[type="submit"],
+  html:has(meta[name="scope-aid"][content="<AID>"]) button {
+    background-color: #123456 !important;
+    border-color: #123456 !important;
+  }
+*/
+
+/* No active rules yet. Add per-form sections below this line. */
