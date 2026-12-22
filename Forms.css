@@ -412,3 +412,23 @@ html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .for
   color: #a31616 !important;
   font-weight: 600 !important;
 }
+
+/* Follow-up 4b: screenshot showed cream rectangle above/below
+   rounded opt-in box and tan ring spill. No always-on item bg,
+   no focus ring shadow; cream only on selected item itself. */
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item:not(.active-option):not(.active):not(:has(input:checked)),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item:not(.active-option):not(.active):not(:has(input:checked)) {
+  background-color: #ffffff !important;
+  box-shadow: none !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item:focus-within,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item:focus-within,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item:active {
+  box-shadow: none !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item label,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item label {
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
