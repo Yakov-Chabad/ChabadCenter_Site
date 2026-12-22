@@ -25,4 +25,89 @@
   }
 */
 
-/* No active rules yet. Add per-form sections below this line. */
+/* ============================================================
+   Chabad Family Chinese Dinner (AID 7769821) — Dec 24, 2026
+   Colors sampled from flyer: cream #fdf7e7, red #d81e1e,
+   tan shading. Form tones: deep red #a31616, tan #e8d5b5,
+   warm brown #4a2c1a. Colors only, no layout changes,
+   except trimming excess space above the flyer graphic.
+   ============================================================ */
+
+/* Section headings (RESERVATION QUANTITY, Payment, Billing Address) */
+html:has(meta[name="scope-aid"][content="7769821"]) .form-header-group .form-header,
+html:has(meta[name="scope-aid"][content="7769821"]) .form-header,
+html:has(meta[name="scope-aid"][content="7769821"]) form h2,
+html:has(meta[name="scope-aid"][content="7769821"]) form h3,
+html:has(meta[name="scope-aid"][content="7769821"]) .form-section-heading,
+html:has(meta[name="scope-aid"][content="7769821"]) td.form-section-heading {
+  color: #a31616 !important;
+  border-color: #e8d5b5 !important;
+}
+
+/* Field labels in warm brown */
+html:has(meta[name="scope-aid"][content="7769821"]) .form-label,
+html:has(meta[name="scope-aid"][content="7769821"]) .form-label-left,
+html:has(meta[name="scope-aid"][content="7769821"]) .form-label-right {
+  color: #4a2c1a !important;
+}
+
+/* Total amount */
+html:has(meta[name="scope-aid"][content="7769821"]) .form-total,
+html:has(meta[name="scope-aid"][content="7769821"]) [class*="total-amount"],
+html:has(meta[name="scope-aid"][content="7769821"]) [id*="total"] {
+  color: #a31616 !important;
+}
+
+/* Submit button */
+html:has(meta[name="scope-aid"][content="7769821"]) .form-submit-button,
+html:has(meta[name="scope-aid"][content="7769821"]) input[type="submit"],
+html:has(meta[name="scope-aid"][content="7769821"]) button[type="submit"] {
+  background-color: #a31616 !important;
+  background-image: none !important;
+  border-color: #a31616 !important;
+  color: #ffffff !important;
+}
+html:has(meta[name="scope-aid"][content="7769821"]) .form-submit-button:hover,
+html:has(meta[name="scope-aid"][content="7769821"]) input[type="submit"]:hover,
+html:has(meta[name="scope-aid"][content="7769821"]) button[type="submit"]:hover {
+  background-color: #8c1212 !important;
+  border-color: #8c1212 !important;
+}
+
+/* Input focus: tan/deep red instead of blue */
+html:has(meta[name="scope-aid"][content="7769821"]) .form-textbox:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) .form-dropdown:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) .form-textarea:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) input:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) select:focus,
+html:has(meta[name="scope-aid"][content="7769821"]) textarea:focus {
+  border-color: #a31616 !important;
+  box-shadow: 0 0 0 1px #e8d5b5 !important;
+  outline-color: #a31616 !important;
+}
+
+/* Quantity steppers: tan accents */
+html:has(meta[name="scope-aid"][content="7769821"]) .form-spinner-up,
+html:has(meta[name="scope-aid"][content="7769821"]) .form-spinner-down,
+html:has(meta[name="scope-aid"][content="7769821"]) .ch-step-btn {
+  background-color: #e8d5b5 !important;
+  color: #4a2c1a !important;
+  border-color: #e8d5b5 !important;
+}
+
+/* Checked radios/checkboxes (sponsorship amounts) */
+html:has(meta[name="scope-aid"][content="7769821"]) input[type="radio"],
+html:has(meta[name="scope-aid"][content="7769821"]) input[type="checkbox"] {
+  accent-color: #a31616 !important;
+}
+
+/* Trim excess space above the flyer graphic:
+   page title block bottom spacing + first image paragraph top margin */
+html:has(meta[name="scope-aid"][content="7769821"]) .article-header {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+html:has(meta[name="scope-aid"][content="7769821"]) p:has(> img) {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
