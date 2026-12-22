@@ -473,3 +473,23 @@ html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all #inp
   -webkit-text-fill-color: #8a6d5a !important;
   opacity: 1 !important;
 }
+
+/* Follow-up 5b: filled Other = selected preset. Typed amount
+   keeps selected color/state after blur, not just on focus.
+   :not(:placeholder-shown) detects a filled Other input. */
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-other-input:not(:placeholder-shown),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-other-input:not(:placeholder-shown),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all #input_partial:not(:placeholder-shown),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item label input[type="text"]:not(:placeholder-shown),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item label input[type="number"]:not(:placeholder-shown) {
+  color: #a31616 !important;
+  -webkit-text-fill-color: #a31616 !important;
+  font-weight: 600 !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-radio-item:has(.form-radio-other-input:not(:placeholder-shown)),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .form-checkbox-item:has(.form-checkbox-other-input:not(:placeholder-shown)) {
+  background-color: #fdf7e7 !important;
+  border: 1px solid #a31616 !important;
+  border-radius: calc(var(--form-field-radius, 8px) * var(--form-scale, 1)) !important;
+  box-shadow: none !important;
+}
