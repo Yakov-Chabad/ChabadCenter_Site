@@ -230,3 +230,39 @@ html:has(form[id="7769821"]) body img[src*="RMcf14042533"] {
   display: block !important;
 }
 
+
+/* Chinese Dinner follow-up (Dec 22): email opt-in box and
+   quantity steppers stayed pale blue in incognito screenshot.
+   Opt-in is a checkbox form-line, not control_optin; steppers
+   are table.form-spinner cells. Target those exact structures. */
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-checkbox-item.form-checkbox-item.form-checkbox-item,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-line[data-type="control_checkbox"] .form-input,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-line:has(.form-checkbox-item) .form-input,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] li.form-line:has(input.form-checkbox) {
+  background-color: #fdf7e7 !important;
+  background-image: none !important;
+  border-color: #e8d5b5 !important;
+  color: #4a2c1a !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-checkbox-item.form-checkbox-item label,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-checkbox-item.form-checkbox-item span {
+  color: #4a2c1a !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] table.form-spinner.form-spinner td.form-spinner-up,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] table.form-spinner.form-spinner td.form-spinner-down,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-spinner-up.form-spinner-up.form-spinner-up,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-spinner-down.form-spinner-down.form-spinner-down,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] table.form-spinner td:not(.form-spinner-input-td),
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .ch-stepper.ch-stepper button,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .ch-stepper.ch-stepper .ch-step-btn {
+  background-color: #e8d5b5 !important;
+  background-image: none !important;
+  border-color: #dcc49c !important;
+  color: #a31616 !important;
+}
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] table.form-spinner td:not(.form-spinner-input-td) a,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-spinner-up a,
+html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"] .form-spinner-down a {
+  color: #a31616 !important;
+  background-color: transparent !important;
+}
