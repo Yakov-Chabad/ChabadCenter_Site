@@ -626,3 +626,7 @@ html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all{back
 html:has(form[id="7658006"]) .jli-add>button{background:#eaf1f8!important;color:#10243e!important;border:2px solid #1d4e89!important;border-radius:12px!important}
 html:has(form[id="7658006"]) .jli-add>button small{color:#5b6b7a!important}
 html:has(form[id="7658006"]) .jli-add>button:hover{background:#d7e5f2!important}
+html:has(form[id="7658006"]) .jli-card{background:#fff;border:1px solid #c9d4e0;border-radius:12px;padding:16px;text-align:center}
+html:has(form[id="7658006"]) .jli-card strong{display:block;font-size:18px;color:#10243e}
+html:has(form[id="7658006"]) .jli-card small{display:block;color:#5b6b7a;margin:6px 0 12px}
+html:has(form[id="7658006"]) .jli-card button{width:100%;padding:12px;border:0;border-radius:8px;background:#1d4e89;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
