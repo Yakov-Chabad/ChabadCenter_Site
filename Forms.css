@@ -493,3 +493,115 @@ html:has(form[id="7769821"]) body form[id="7769821"][id="7769821"].form-all .for
   border-radius: calc(var(--form-field-radius, 8px) * var(--form-scale, 1)) !important;
   box-shadow: none !important;
 }
+
+/* ============================================================
+   JLI course registration (AID 7658006) — generic course form
+   Professional navy/white, reusable for future courses.
+   Scoped to this one form only.
+   ============================================================ */
+html:has(form[id="7658006"]) {
+  --primary-form-color: #10243e;
+  --contrast-form-color: #10243e;
+  --accent-form-color: #1d4e89;
+  --accent-form-light: #eaf1f8;
+  --accent-form-medium: #d7e5f2;
+  --text-form-dark: #1c2733;
+  --border-form-color: #c9d4e0;
+  --text-form-muted: #5b6b7a;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all {
+  --primary-form-color: #10243e;
+  --contrast-form-color: #10243e;
+  --accent-form-color: #1d4e89;
+  --accent-form-light: #eaf1f8;
+  --accent-form-medium: #d7e5f2;
+  --text-form-dark: #1c2733;
+  --border-form-color: #c9d4e0;
+  --text-form-muted: #5b6b7a;
+  box-sizing: border-box !important;
+  max-width: 680px !important;
+  margin: 0 auto !important;
+  padding: 32px 28px 48px !important;
+  background: #ffffff !important;
+  color: #1c2733 !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all *,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all *::before,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all *::after {
+  box-sizing: border-box !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-header,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all [data-type="control_head"] h2,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all [data-type="control_head"] h3 {
+  color: #10243e !important;
+  border-color: #d7e5f2 !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-label,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-label-top,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-label-left {
+  color: #1c2733 !important;
+  font-weight: 600 !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-sub-label,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-subHeader {
+  color: #5b6b7a !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-textbox,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-textarea,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-dropdown {
+  width: 100% !important;
+  max-width: 100% !important;
+  border: 1px solid #c9d4e0 !important;
+  border-radius: 8px !important;
+  background: #ffffff !important;
+  color: #1c2733 !important;
+  padding: 12px 14px !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-textbox:focus,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-textarea:focus,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-dropdown:focus {
+  border-color: #1d4e89 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px #eaf1f8 !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .custom-number-wrapper button.qty-btn {
+  background: #d7e5f2 !important;
+  color: #10243e !important;
+  border-color: #c9d4e0 !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-radio-item,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-checkbox-item {
+  border: 1px solid #c9d4e0 !important;
+  border-radius: 8px !important;
+  background: #ffffff !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-radio-item.active,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-radio-item.active-option,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-checkbox-item.active,
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-checkbox-item.active-option {
+  background: #eaf1f8 !important;
+  border-color: #1d4e89 !important;
+  color: #10243e !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all #total_amount {
+  color: #1d4e89 !important;
+  font-weight: 700 !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-submit-button {
+  background: #10243e !important;
+  border-color: #10243e !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+  padding: 14px 28px !important;
+  font-weight: 600 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all .form-submit-button:hover {
+  filter: brightness(1.15) !important;
+}
+@media (max-width: 640px) {
+  html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all {
+    padding: 24px 16px 40px !important;
+  }
+}
