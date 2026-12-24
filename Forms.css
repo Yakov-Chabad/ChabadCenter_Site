@@ -623,3 +623,6 @@ html:has(form[id="7658006"]) .jli-add>button{background:#10243e!important;color:
 html:has(form[id="7658006"]) .jli-add>button small{color:#d7e5f2!important}
 html:has(form[id="7658006"]) .jli-add>button:active{transform:scale(.98)}
 html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all{background:transparent!important}
+html:has(form[id="7658006"]) .jli-add>button{background:#eaf1f8!important;color:#10243e!important;border:2px solid #1d4e89!important;border-radius:12px!important}
+html:has(form[id="7658006"]) .jli-add>button small{color:#5b6b7a!important}
+html:has(form[id="7658006"]) .jli-add>button:hover{background:#d7e5f2!important}
