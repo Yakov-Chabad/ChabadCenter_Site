@@ -633,5 +633,3 @@ html:has(form[id="7658006"]) .jli-card button{width:100%;padding:12px;border:0;b
 html:has(form[id="7658006"]) .jli-add{align-items:stretch!important}
 html:has(form[id="7658006"]) .jli-card{display:flex!important;flex-direction:column!important;height:100%!important;box-sizing:border-box!important}
 html:has(form[id="7658006"]) .jli-card button{margin-top:auto!important}
-html:has(meta[name="scope-aid"][content="7783775"]) .jlimp-sessions,html:has(meta[name="scope-aid"][content="7783775"]) [class*="session"]{word-break:normal!important;overflow-wrap:normal!important}
-@media(min-width:769px){html:has(meta[name="scope-aid"][content="7783775"]) *{min-width:0}}
