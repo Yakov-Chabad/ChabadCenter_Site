@@ -618,3 +618,4 @@ html:has(form[id="7658006"]) .jli-add>button{padding:16px 10px;border:2px solid 
 html:has(form[id="7658006"]) .jli-list{grid-column:1/-1;display:grid;gap:8px}
 html:has(form[id="7658006"]) .jli-item{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border:1px solid #c9d4e0;border-radius:8px;background:#fff}
 html:has(form[id="7658006"]) .jli-item button{border:0;background:none;color:#a31616;font-weight:600;cursor:pointer}
+html:has(form[id="7658006"]) .jli-add>button small{display:block;font-weight:400;font-size:13px;margin-top:4px;color:#5b6b7a}
