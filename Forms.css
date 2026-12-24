@@ -636,4 +636,4 @@ html:has(form[id="7658006"]) .jli-card button{margin-top:auto!important}
 html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all{padding-top:8px!important}
 html:has(form[id="7658006"]) .article-header{margin-bottom:0!important;padding-bottom:0!important}
 html:has(form[id="7658006"]) body{position:relative!important}
-html:has(form[id="7658006"]) form[id="7658006"] .form-line:has(a[href="https://www.thechabadcenter.org/JLI"]){position:absolute!important;top:8px!important;left:16px!important;margin:0!important;padding:0!important;z-index:5!important}
+html:has(form[id="7658006"]) form[id="7658006"] .form-line:has(a[href="https://www.thechabadcenter.org/JLI"]){position:fixed!important;top:52px!important;left:16px!important;margin:0!important;padding:0!important;z-index:5!important}
