@@ -622,3 +622,4 @@ html:has(form[id="7658006"]) .jli-add>button small{display:block;font-weight:400
 html:has(form[id="7658006"]) .jli-add>button{background:#10243e!important;color:#fff!important;border-color:#10243e!important;box-shadow:0 2px 6px rgba(16,36,62,.25)}
 html:has(form[id="7658006"]) .jli-add>button small{color:#d7e5f2!important}
 html:has(form[id="7658006"]) .jli-add>button:active{transform:scale(.98)}
+html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all{background:transparent!important}
