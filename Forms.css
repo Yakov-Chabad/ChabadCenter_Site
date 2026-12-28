@@ -681,77 +681,81 @@ html:has(form[id="7790104"]) body .js-content {
   padding-top: 0 !important;
   margin-top: 0 !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-all.form-all {
   padding-top: 16px !important;
   margin-top: 0 !important;
   background-color: #f7f0e6 !important;
   color: #47220f !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line[data-type="control_image"],
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line[data-type="control_text"]:has(img) {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line[data-type="control_image"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line[data-type="control_text"]:has(img) {
   margin-top: 0 !important;
   padding-top: 0 !important;
 }
 /* Headings: serif, chocolate, like flyer */
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-header.form-header,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-header-group .form-header,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_head"] .form-header,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_head"] h2,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_head"] h3,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all h2.form-header,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all h3.form-header,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all tr.credit_card th,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all tr.billing_address th,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-address-table th,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_payform"] > .form-label.form-label,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-payment-methods > .form-label {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-header.form-header,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-header-group .form-header,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_head"] .form-header,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_head"] h2,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_head"] h3,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] h2.form-header,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] h3.form-header,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] tr.credit_card th,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] tr.billing_address th,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-address-table th,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_payform"] > .form-label.form-label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-payment-methods > .form-label {
   color: #47220f !important;
   border-color: #d9c3a5 !important;
   font-family: Georgia, "Times New Roman", serif !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-subHeader,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-sub-header {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-subHeader,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-sub-header {
   color: #8a6d5a !important;
 }
 /* Labels */
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-label.form-label,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-label-left,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-label-right,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-label-top,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-sub-label-container label.form-sub-label,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-address-table label,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .credit_card label,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .billing_address label {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-label.form-label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-label-left.form-label-left,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-label-right.form-label-right,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-label-top.form-label-top,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-sub-label-container label.form-sub-label.form-sub-label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-address-table label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .credit_card label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .billing_address label {
   color: #47220f !important;
 }
 /* Fields and focus: tan-gold */
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-textbox,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-textarea,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-dropdown {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-textbox,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-textarea,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-dropdown {
   border-color: #d9c3a5 !important;
   color: #47220f !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input:focus,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all select:focus,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all textarea:focus,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-textbox:focus,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-dropdown:focus,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-textarea:focus,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .stripe-elements-mountpoint:focus-within {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] input:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] select:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] textarea:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-textbox:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-dropdown:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-textarea:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .stripe-elements-mountpoint:focus-within {
   border-color: #a9824f !important;
   box-shadow: 0 0 0 3px rgba(233, 220, 200, 0.9) !important;
   outline-color: #a9824f !important;
 }
 /* Total and submit: chocolate, dark brown pill like $36 pill */
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all #total_amount#total_amount,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_totalamount"] .form-input {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] #total_amount#total_amount#total_amount,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] #total_amount#total_amount span,
+html:has(form[id="7790104"]) body #total_amount#total_amount,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_totalamount"] .form-input.form-input {
   color: #47220f !important;
   font-family: Georgia, "Times New Roman", serif !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-submit-button.form-submit-button,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-buttons-wrapper button,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="submit"][type="submit"],
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all button[type="submit"][type="submit"] {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-submit-button.form-submit-button.form-submit-button,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] button.form-submit-button.form-submit-button,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] input.form-submit-button.form-submit-button,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-buttons-wrapper.form-buttons-wrapper button,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] input[type="submit"][type="submit"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] button[type="submit"][type="submit"] {
   background-color: #4b1e0d !important;
   background-image: none !important;
   border-color: #4b1e0d !important;
@@ -759,17 +763,17 @@ html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all butt
   color: #f7f0e6 !important;
   box-shadow: 0 4px 12px rgba(75, 30, 13, 0.25) !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-submit-button:hover,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="submit"]:hover {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-submit-button:hover,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] input[type="submit"]:hover {
   background-color: #47220f !important;
   border-color: #47220f !important;
   color: #f7f0e6 !important;
   filter: brightness(1.15) !important;
 }
 /* Steppers if present */
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .custom-number-wrapper .qty-btn,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all table.form-spinner td.form-spinner-up,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all table.form-spinner td.form-spinner-down {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .custom-number-wrapper .qty-btn,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] table.form-spinner td.form-spinner-up,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] table.form-spinner td.form-spinner-down {
   background: #e9dcc8 !important;
   background-color: #e9dcc8 !important;
   color: #47220f !important;
@@ -777,113 +781,141 @@ html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all tabl
 }
 /* Opt-in, sponsorship, volunteer, payment items:
    highlight only inside rounded item, containers transparent */
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line:has(.form-checkbox-item),
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line:has(.form-radio-item),
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line .form-input:has(.form-checkbox-item),
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line .form-input:has(.form-radio-item),
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_optin"] {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line:has(.form-checkbox-item),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line:has(.form-radio-item),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line .form-input:has(.form-checkbox-item),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line .form-input:has(.form-radio-item),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_optin"] {
   background-color: transparent !important;
   background-image: none !important;
   border-color: transparent !important;
   box-shadow: none !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item {
   border-radius: calc(var(--form-field-radius, 8px) * var(--form-scale, 1)) !important;
   overflow: hidden !important;
   border-color: #d9c3a5 !important;
   color: #47220f !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:not(.active-option):not(.active):not(:has(input:checked)),
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:not(.active-option):not(.active):not(:has(input:checked)) {
-  background-color: #ffffff !important;
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item:not(.active-option):not(.active):not(:has(input:checked)),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item:not(.active-option):not(.active):not(:has(input:checked)) {
+  background-color: #fdf9f2 !important;
   box-shadow: none !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item.active-option,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item.active,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:has(input:checked),
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item.active-option,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item.active,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:has(input:checked),
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:has(.form-checkbox-other-input:not(:placeholder-shown)),
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:has(.form-radio-other-input:not(:placeholder-shown)) {
-  background-color: #f7f0e6 !important;
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item.active-option,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item.active,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item:has(input:checked),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item.active-option,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item.active,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item:has(input:checked),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item:has(.form-checkbox-other-input:not(:placeholder-shown)),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item:has(.form-radio-other-input:not(:placeholder-shown)) {
+  background-color: #efe0cc !important;
   background-image: none !important;
   border: 1px solid #a9824f !important;
   border-radius: calc(var(--form-field-radius, 8px) * var(--form-scale, 1)) !important;
   box-shadow: none !important;
   color: #47220f !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item label,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item label {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item label {
   background-color: transparent !important;
   background-image: none !important;
   box-shadow: none !important;
   color: #47220f !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item.active-option label,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item.active label,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:has(input:checked) label,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item.active-option label,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item.active label,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:has(input:checked) label {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item.active-option label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item.active label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item:has(input:checked) label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item.active-option label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item.active label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item:has(input:checked) label {
   background-color: transparent !important;
   color: #47220f !important;
   font-weight: 600 !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:hover,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:hover {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item:hover,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item:hover {
   border-color: #a9824f !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:focus-within,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:focus-within,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:active {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item:focus-within,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item:focus-within,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item:active {
   box-shadow: none !important;
   border-color: #a9824f !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="radio"],
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="checkbox"] {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] input[type="radio"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] input[type="checkbox"] {
   accent-color: #47220f !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="checkbox"]:checked {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] input[type="checkbox"]:checked {
   background-color: #47220f !important;
   border-color: #47220f !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="radio"]:checked {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] input[type="radio"]:checked {
   border-color: #47220f !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="radio"]:checked::after {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] input[type="radio"]:checked::after {
   background-color: #47220f !important;
 }
 /* Other amount text matches amounts, filled = selected */
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-other-input.form-radio-other-input,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-other-input.form-checkbox-other-input,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all #input_partial#input_partial,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item label input[type="text"],
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item label input[type="number"],
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item label input[type="text"],
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item label input[type="number"] {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-other-input.form-radio-other-input,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-other-input.form-checkbox-other-input,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] #input_partial#input_partial,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item label input[type="text"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-item label input[type="number"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item label input[type="text"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-item label input[type="number"] {
   color: #47220f !important;
   -webkit-text-fill-color: #47220f !important;
   caret-color: #a9824f !important;
   font: inherit !important;
   background-color: transparent !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-other-input:focus,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-other-input:focus,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all #input_partial:focus,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-other-input:not(:placeholder-shown),
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-other-input:not(:placeholder-shown),
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all #input_partial:not(:placeholder-shown) {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-other-input:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-other-input:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] #input_partial:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-other-input:not(:placeholder-shown),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-other-input:not(:placeholder-shown),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] #input_partial:not(:placeholder-shown) {
   color: #47220f !important;
   -webkit-text-fill-color: #47220f !important;
   font-weight: 600 !important;
   border-color: #a9824f !important;
 }
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-other-input::placeholder,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-other-input::placeholder,
-html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all #input_partial::placeholder {
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-radio-other-input::placeholder,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-checkbox-other-input::placeholder,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] #input_partial::placeholder {
   color: #8a6d5a !important;
   -webkit-text-fill-color: #8a6d5a !important;
   opacity: 1 !important;
+}
+
+/* Top gap fix Dec 28: .form-all is inside the form, so the
+   earlier form.form-all rules never matched. Inner .form-all
+   padding-top 16px above, plus first line / flyer image
+   containers margin and padding 0, total about 16px. */
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-all > .form-line:first-child,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line[data-type="control_image"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line:has(> .form-input > div > img.form-image),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] :is(.form-input,.form-input-wide) > div:has(> img.form-image),
+html:has(form[id="7790104"]) body p:has(> img[src*="VHqj14052388"]),
+html:has(form[id="7790104"]) body div:has(> img[src*="VHqj14052388"]),
+html:has(form[id="7790104"]) body li:has(> img[src*="VHqj14052388"]),
+html:has(form[id="7790104"]) body .form-line:has(img[src*="VHqj14052388"]),
+html:has(form[id="7790104"]) body p:has(> img[src*="Xqby14052407"]),
+html:has(form[id="7790104"]) body div:has(> img[src*="Xqby14052407"]),
+html:has(form[id="7790104"]) body li:has(> img[src*="Xqby14052407"]),
+html:has(form[id="7790104"]) body .form-line:has(img[src*="Xqby14052407"]),
+html:has(form[id="7790104"]) body p:has(> img[src*="WBxb14052408"]),
+html:has(form[id="7790104"]) body div:has(> img[src*="WBxb14052408"]),
+html:has(form[id="7790104"]) body li:has(> img[src*="WBxb14052408"]),
+html:has(form[id="7790104"]) body .form-line:has(img[src*="WBxb14052408"]) {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] img.form-image {
+  margin-top: 0 !important;
+  display: block !important;
 }
