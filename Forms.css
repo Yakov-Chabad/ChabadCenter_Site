@@ -1015,3 +1015,69 @@ html:has(form[id="7790104"]) body img[src*="XXaX14052073"] {
     padding-top: 0 !important;
   }
 }
+
+/* Tu Bishvat mobile overflow Dec 28: Android screenshot showed
+   page swiping sideways, typed text lines running past the
+   cream form into white space, flyer clipped. Yakov said it
+   predates our CSS, likely inline styles in the form text
+   section (fixed width / letter-spacing / nowrap). Contain
+   everything inside the viewport, scoped to this form only. */
+html:has(form[id="7790104"]),
+html:has(form[id="7790104"]) body {
+  overflow-x: hidden !important;
+  max-width: 100% !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-all.form-all,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-section.form-section,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line.form-line,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-input.form-input,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-input-wide.form-input-wide,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-html.form-html,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_text"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_head"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_image"] {
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  overflow-x: hidden !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-html *,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_text"] *,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_head"] * {
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  white-space: normal !important;
+  overflow-wrap: break-word !important;
+  word-wrap: break-word !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] div,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] p,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] span,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] table {
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] img,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] img.form-image,
+html:has(form[id="7790104"]) body img[src*="XXaX14052073"] {
+  max-width: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  display: block !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+@media (max-width: 768px) {
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-html *,
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_text"] *,
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_head"] *,
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-header,
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-subHeader {
+    letter-spacing: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-all.form-all {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+}
