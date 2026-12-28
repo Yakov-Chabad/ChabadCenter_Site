@@ -636,3 +636,254 @@ html:has(form[id="7658006"]) .jli-card button{margin-top:auto!important}
 html:has(form[id="7658006"]) body form[id="7658006"][id="7658006"].form-all{padding-top:8px!important}
 html:has(form[id="7658006"]) .article-header{margin-bottom:0!important;padding-bottom:0!important}
 
+
+/* ============================================================
+   Tu Bishvat Workshop - Stuffed Dates (AID 7790104)
+   Jan 13, 2027. Colors sampled from flyer: cream #ede1d3,
+   chocolate text #402010, pill brown #4b1e0d, tan-gold.
+   Form tones: cream #f7f0e6, chocolate #47220f,
+   tan-gold #a9824f, border #d9c3a5, muted #8a6d5a.
+   Colors only, plus top padding trim requested Dec 28.
+   Mechanism copied from Chinese Dinner 7769821 section.
+   ============================================================ */
+html:has(form[id="7790104"]),
+html:has(form[id="7790104"]) body form[id="7790104"] {
+  --primary-form-color: #47220f !important;
+  --contrast-form-color: #47220f !important;
+  --accent-form-color: #a9824f !important;
+  --accent-form-light: #f7f0e6 !important;
+  --accent-form-medium: #e9dcc8 !important;
+  --text-form-dark: #47220f !important;
+  --border-form-color: #d9c3a5 !important;
+  --text-form-muted: #8a6d5a !important;
+}
+/* Top white space: about 60px to about 16px, no clipping */
+html:has(form[id="7790104"]) body .article-header.article-header,
+html:has(form[id="7790104"]) body header.article-header {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+html:has(form[id="7790104"]) body .article-header__title.article-header__title,
+html:has(form[id="7790104"]) body .article-header h1 {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+html:has(form[id="7790104"]) body #ContentBody#ContentBody,
+html:has(form[id="7790104"]) body #formContainer#formContainer,
+html:has(form[id="7790104"]) body #co_content_container,
+html:has(form[id="7790104"]) body #co_body_container,
+html:has(form[id="7790104"]) body .master-content-wrapper,
+html:has(form[id="7790104"]) body .content-area-parent,
+html:has(form[id="7790104"]) body article.content,
+html:has(form[id="7790104"]) body .js-content {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all {
+  padding-top: 16px !important;
+  margin-top: 0 !important;
+  background-color: #f7f0e6 !important;
+  color: #47220f !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line[data-type="control_image"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line[data-type="control_text"]:has(img) {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+/* Headings: serif, chocolate, like flyer */
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-header.form-header,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-header-group .form-header,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_head"] .form-header,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_head"] h2,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_head"] h3,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all h2.form-header,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all h3.form-header,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all tr.credit_card th,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all tr.billing_address th,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-address-table th,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_payform"] > .form-label.form-label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-payment-methods > .form-label {
+  color: #47220f !important;
+  border-color: #d9c3a5 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-subHeader,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-sub-header {
+  color: #8a6d5a !important;
+}
+/* Labels */
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-label.form-label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-label-left,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-label-right,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-label-top,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-sub-label-container label.form-sub-label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-address-table label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .credit_card label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .billing_address label {
+  color: #47220f !important;
+}
+/* Fields and focus: tan-gold */
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-textbox,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-textarea,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-dropdown {
+  border-color: #d9c3a5 !important;
+  color: #47220f !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all select:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all textarea:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-textbox:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-dropdown:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-textarea:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .stripe-elements-mountpoint:focus-within {
+  border-color: #a9824f !important;
+  box-shadow: 0 0 0 3px rgba(233, 220, 200, 0.9) !important;
+  outline-color: #a9824f !important;
+}
+/* Total and submit: chocolate, dark brown pill like $36 pill */
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all #total_amount#total_amount,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_totalamount"] .form-input {
+  color: #47220f !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-submit-button.form-submit-button,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-buttons-wrapper button,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="submit"][type="submit"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all button[type="submit"][type="submit"] {
+  background-color: #4b1e0d !important;
+  background-image: none !important;
+  border-color: #4b1e0d !important;
+  border-radius: 999px !important;
+  color: #f7f0e6 !important;
+  box-shadow: 0 4px 12px rgba(75, 30, 13, 0.25) !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-submit-button:hover,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="submit"]:hover {
+  background-color: #47220f !important;
+  border-color: #47220f !important;
+  color: #f7f0e6 !important;
+  filter: brightness(1.15) !important;
+}
+/* Steppers if present */
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .custom-number-wrapper .qty-btn,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all table.form-spinner td.form-spinner-up,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all table.form-spinner td.form-spinner-down {
+  background: #e9dcc8 !important;
+  background-color: #e9dcc8 !important;
+  color: #47220f !important;
+  border-color: #d9c3a5 !important;
+}
+/* Opt-in, sponsorship, volunteer, payment items:
+   highlight only inside rounded item, containers transparent */
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line:has(.form-checkbox-item),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line:has(.form-radio-item),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line .form-input:has(.form-checkbox-item),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-line .form-input:has(.form-radio-item),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all [data-type="control_optin"] {
+  background-color: transparent !important;
+  background-image: none !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item {
+  border-radius: calc(var(--form-field-radius, 8px) * var(--form-scale, 1)) !important;
+  overflow: hidden !important;
+  border-color: #d9c3a5 !important;
+  color: #47220f !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:not(.active-option):not(.active):not(:has(input:checked)),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:not(.active-option):not(.active):not(:has(input:checked)) {
+  background-color: #ffffff !important;
+  box-shadow: none !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item.active-option,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item.active,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:has(input:checked),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item.active-option,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item.active,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:has(input:checked),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:has(.form-checkbox-other-input:not(:placeholder-shown)),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:has(.form-radio-other-input:not(:placeholder-shown)) {
+  background-color: #f7f0e6 !important;
+  background-image: none !important;
+  border: 1px solid #a9824f !important;
+  border-radius: calc(var(--form-field-radius, 8px) * var(--form-scale, 1)) !important;
+  box-shadow: none !important;
+  color: #47220f !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item label {
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: #47220f !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item.active-option label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item.active label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:has(input:checked) label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item.active-option label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item.active label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:has(input:checked) label {
+  background-color: transparent !important;
+  color: #47220f !important;
+  font-weight: 600 !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:hover,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:hover {
+  border-color: #a9824f !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item:focus-within,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:focus-within,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item:active {
+  box-shadow: none !important;
+  border-color: #a9824f !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="radio"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="checkbox"] {
+  accent-color: #47220f !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="checkbox"]:checked {
+  background-color: #47220f !important;
+  border-color: #47220f !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="radio"]:checked {
+  border-color: #47220f !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all input[type="radio"]:checked::after {
+  background-color: #47220f !important;
+}
+/* Other amount text matches amounts, filled = selected */
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-other-input.form-radio-other-input,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-other-input.form-checkbox-other-input,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all #input_partial#input_partial,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item label input[type="text"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-item label input[type="number"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item label input[type="text"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-item label input[type="number"] {
+  color: #47220f !important;
+  -webkit-text-fill-color: #47220f !important;
+  caret-color: #a9824f !important;
+  font: inherit !important;
+  background-color: transparent !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-other-input:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-other-input:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all #input_partial:focus,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-other-input:not(:placeholder-shown),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-other-input:not(:placeholder-shown),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all #input_partial:not(:placeholder-shown) {
+  color: #47220f !important;
+  -webkit-text-fill-color: #47220f !important;
+  font-weight: 600 !important;
+  border-color: #a9824f !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-radio-other-input::placeholder,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all .form-checkbox-other-input::placeholder,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"].form-all #input_partial::placeholder {
+  color: #8a6d5a !important;
+  -webkit-text-fill-color: #8a6d5a !important;
+  opacity: 1 !important;
+}
