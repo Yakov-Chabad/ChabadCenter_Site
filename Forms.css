@@ -919,3 +919,99 @@ html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] img.form-imag
   margin-top: 0 !important;
   display: block !important;
 }
+
+/* Tu Bishvat follow-up Dec 28: main labels stayed charcoal
+   and top gap stayed about 68px on mobile. Main label text
+   sits in inner elements (span/b/label inside label_ and
+   .form-label-top), so color the descendants too. Top gap:
+   .form-all wraps ul.form-section > li.form-line, so the
+   earlier .form-all > .form-line rule never matched, and
+   template containers above the form add their own padding.
+   Zero those, keep form-all padding-top 16px as the gap. */
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-label.form-label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-label.form-label *,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-label-top.form-label-top,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-label-top.form-label-top *,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-label-left.form-label-left *,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-label-right.form-label-right *,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [id^="label_"][id^="label_"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [id^="label_"][id^="label_"] *,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line > label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line > label *,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_totalamount"] .form-label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_totalamount"] .form-label *,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_totalamount"] label,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] [data-type="control_totalamount"] label * {
+  color: #47220f !important;
+  -webkit-text-fill-color: #47220f !important;
+}
+html:has(form[id="7790104"]) body .co_body.co_body,
+html:has(form[id="7790104"]) body #chabad_main_content#chabad_main_content,
+html:has(form[id="7790104"]) body #chabad_body_content#chabad_body_content,
+html:has(form[id="7790104"]) body div.chabad_left_column.chabad_left_column,
+html:has(form[id="7790104"]) body .article-body.article-body,
+html:has(form[id="7790104"]) body .article-content.article-content,
+html:has(form[id="7790104"]) body .page-content.page-content,
+html:has(form[id="7790104"]) body .content-wrapper.content-wrapper,
+html:has(form[id="7790104"]) body main.main,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+html:has(form[id="7790104"]) body .article-header.article-header {
+  min-height: 0 !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-all.form-all {
+  padding-top: 16px !important;
+  margin-top: 0 !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-section.form-section,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] ul.form-section,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-all > ul,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-section > .form-line:first-child,
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-section > .form-line:nth-child(2),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line[data-type="control_image"],
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line[data-type="control_text"]:has(img),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line:has(img.form-image),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-html:has(img),
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] p:has(> img),
+html:has(form[id="7790104"]) body p:has(> img[src*="XXaX14052073"]),
+html:has(form[id="7790104"]) body div:has(> img[src*="XXaX14052073"]),
+html:has(form[id="7790104"]) body li:has(> img[src*="XXaX14052073"]),
+html:has(form[id="7790104"]) body .form-line:has(img[src*="XXaX14052073"]) {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] img.form-image,
+html:has(form[id="7790104"]) body img[src*="XXaX14052073"] {
+  margin-top: 0 !important;
+  display: block !important;
+}
+@media (max-width: 768px) {
+  html:has(form[id="7790104"]) body .article-header.article-header,
+  html:has(form[id="7790104"]) body #ContentBody#ContentBody,
+  html:has(form[id="7790104"]) body #formContainer#formContainer,
+  html:has(form[id="7790104"]) body #co_content_container,
+  html:has(form[id="7790104"]) body #co_body_container,
+  html:has(form[id="7790104"]) body .co_body.co_body,
+  html:has(form[id="7790104"]) body #chabad_main_content#chabad_main_content,
+  html:has(form[id="7790104"]) body #chabad_body_content#chabad_body_content,
+  html:has(form[id="7790104"]) body .master-content-wrapper,
+  html:has(form[id="7790104"]) body .content-area-parent,
+  html:has(form[id="7790104"]) body article.content,
+  html:has(form[id="7790104"]) body .js-content {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-all.form-all {
+    padding-top: 16px !important;
+  }
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-section.form-section,
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-section > .form-line:first-child,
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-section > .form-line:nth-child(2),
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line[data-type="control_image"],
+  html:has(form[id="7790104"]) body form[id="7790104"][id="7790104"] .form-line:has(img.form-image) {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+}
